@@ -1,5 +1,5 @@
 [project]
-name = "yunxin-mcp-server"
+name = "iflow-mcp_netease-im-yunxin-mcp-server"
 version = "0.1.6"
 description = "yunxin mcp server to request im/rtc api"
 readme = "README.md"
